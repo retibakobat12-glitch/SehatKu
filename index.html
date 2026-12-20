@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SehatKu - Pemesanan Dokter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">💚 SehatKu</div>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#dokter">Cari Dokter</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#pemesanan">Pemesanan</a>
+        </nav>
+
+        <a href="#pemesanan" class="login-btn">Buat Janji</a>
+    </header>
+
+    <!-- BERANDA -->
+    <section class="hero" id="beranda">
+        <div class="hero-text">
+            <h1>Temukan Dokter Terbaik Untuk Kesehatan Anda</h1>
+
+            <p>
+                SehatKu membantu Anda menemukan dokter,
+                melihat jadwal praktik, dan melakukan
+                pemesanan konsultasi secara online.
+            </p>
+
+            <a href="#dokter" class="btn">Cari Dokter Sekarang</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600"
+                 alt="Dokter SehatKu">
+        </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section class="layanan" id="layanan">
+        <h2>Layanan Kami</h2>
+        <p class="subtitle">Pilih layanan kesehatan sesuai kebutuhan Anda.</p>
+
+        <div class="layanan-container">
+
+            <div class="layanan-card">
+                <span>👨‍⚕️</span>
+                <h3>Konsultasi Dokter</h3>
+                <p>Temukan dokter sesuai kebutuhan kesehatan Anda.</p>
+            </div>
+
+            <div class="layanan-card">
+                <span>📅</span>
+                <h3>Jadwal Praktik</h3>
+                <p>Lihat jadwal praktik dokter dengan mudah.</p>
+            </div>
+
+            <div class="layanan-card">
+                <span>📋</span>
+                <h3>Pemesanan Online</h3>
+                <p>Buat janji konsultasi tanpa harus antre untuk mendaftar.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DAFTAR DOKTER -->
+    <section class="dokter" id="dokter">
+        <h2>Dokter Pilihan</h2>
+        <p class="subtitle">Pilih dokter yang ingin Anda kunjungi.</p>
+
+        <div class="dokter-container">
+
+            <div class="dokter-card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400"
+                     alt="Dokter Andi">
+
+                <h3>Dr. Andi Pratama</h3>
+                <p>Dokter Umum</p>
+                <span>Jadwal: Senin - Jumat</span>
+                <a href="#pemesanan" class="btn">Pilih Dokter</a>
+            </div>
+
+            <div class="dokter-card">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400"
+                     alt="Dokter Siti">
+
+                <h3>Dr. Siti Rahma</h3>
+                <p>Dokter Gigi</p>
+                <span>Jadwal: Senin - Sabtu</span>
+                <a href="#pemesanan" class="btn">Pilih Dokter</a>
+            </div>
+
+            <div class="dokter-card">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400"
+                     alt="Dokter Budi">
+
+                <h3>Dr. Budi Santoso</h3>
+                <p>Dokter Spesialis Anak</p>
+                <span>Jadwal: Selasa - Jumat</span>
+                <a href="#pemesanan" class="btn">Pilih Dokter</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PEMESANAN -->
+    <section class="pemesanan" id="pemesanan">
+        <h2>Form Pemesanan Dokter</h2>
+        <p class="subtitle">Silakan isi data untuk membuat janji konsultasi.</p>
+
+        <form action="#" method="get">
+
+            <label>Nama Pasien</label>
+            <input type="text" placeholder="Masukkan nama lengkap" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan email" required>
+
+            <label>Nomor Telepon</label>
+            <input type="tel" placeholder="Masukkan nomor telepon" required>
+
+            <label>Pilih Dokter</label>
+            <select required>
+                <option value="">-- Pilih Dokter --</option>
+                <option>Dr. Andi Pratama - Dokter Umum</option>
+                <option>Dr. Siti Rahma - Dokter Gigi</option>
+                <option>Dr. Budi Santoso - Spesialis Anak</option>
+            </select>
+
+            <label>Tanggal Konsultasi</label>
+            <input type="date" required>
+
+            <label>Waktu Konsultasi</label>
+            <select required>
+                <option value="">-- Pilih Waktu --</option>
+                <option>09.00 - 10.00</option>
+                <option>10.00 - 11.00</option>
+                <option>13.00 - 14.00</option>
+                <option>14.00 - 15.00</option>
+            </select>
+
+            <label>Keluhan atau Keperluan</label>
+            <textarea placeholder="Tuliskan keluhan atau keperluan Anda"></textarea>
+
+            <button type="submit">Kirim Pemesanan</button>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>💚 SehatKu</h3>
+        <p>Layanan pemesanan dokter online untuk memudahkan akses kesehatan.</p>
+        <p>&copy; 2026 SehatKu. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
